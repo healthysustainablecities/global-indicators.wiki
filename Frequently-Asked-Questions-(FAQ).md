@@ -53,4 +53,19 @@ Perhaps you have come across a use case or data format that we haven't considere
 
 Contributions are welcome! Some advice on doing this is found [here](https://opensource.guide/how-to-contribute/#how-to-submit-a-contribution).
 
+### Drop a study region databaes and restart an analysis
+If you have commenced an analysis but want to drop any existing results, for example if you have changed your study region configuration to address issues such as the above, you can do this using Python.  At the GHSCI command prompt, enter 'Python', and the following:
+
+```
+import ghsci
+r = ghsci.Region('your_study_region_name')
+r.drop()
+```
+
+If you have any connections to this region database active (for example, in Jupyter Lab or using QGIS or ArcGIS), close these.
+
+You will be asked if you really want to do this and prompted to confirm.  
+
+Once the database has been removed, you will still have to manually remove any files and folders in the study region folder at `process/data/_study_region_outputs/your_study_region_name`, or alternately, rename that folder (perhaps using the date at which it was current) as a back up.
+
 
