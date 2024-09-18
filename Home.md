@@ -15,6 +15,12 @@ See [3. Running Example](https://github.com/healthysustainablecities/global-indi
 **Sensitivity analyses for boundary impact on spatial indicators**       
 See [4. Advanced Features](https://github.com/healthysustainablecities/global-indicators/wiki/4.-Advanced-Features)
 
+**Detailed setup and configuration guide**     
+See [5. Detailed Setup](https://github.com/healthysustainablecities/global-indicators/wiki/5.-Detailed-Setup) for more details and data
+
+**Useful links and resources**    
+See [useful links and resources](https://github.com/healthysustainablecities/global-indicators/wiki/6.-Useful-Links-and-Resources) for quick reference.
+
 **Where to get help**         
 This site includes instructions for using the GHSCI software and calculating the indicators. For further help or if you get stuck refer to [7. Frequently Asked Questions (FAQ)](https://github.com/healthysustainablecities/global-indicators/wiki/7.-Frequently-Asked-Questions-(FAQ)) and if you still have questions please contact [info@healthysustainablecities.org](mailto:info@healthysustainablecities.org)
 
