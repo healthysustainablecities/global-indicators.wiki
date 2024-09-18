@@ -9,7 +9,7 @@ The software can be configured to support comparisons within- and between-cities
 
 *Figure 1. The GHSCI tool can be used to create and report on policy and spatial indicators for cities around the world from your web browser, or optionally as code, a Jupyter notebook, or from the command line*
 
-[![image](https://github.com/user-attachments/assets/232bc44c-3bab-46a8-ba92-b72266b5f223)](https://www.youtube.com/watch?v=RcDBi6Fb_RU "Global Healthy and Sustainable City Indicators open source software")
+[![image](https://github.com/user-attachments/assets/7a1149ec-cd40-480c-8f03-fee40db40397)](https://www.youtube.com/watch?v=RcDBi6Fb_RU "Global Healthy and Sustainable City Indicators open source software")
 
 ## What does this do?
 The software can be configured to calculate and report on policy and spatial indicators for healthy and sustainable cities in diverse contexts globally. The core set of spatial indicators is calculated for point locations, a small area grid (e.g. 100m), and overall city estimates.  Optionally, indicators can also be calculated for custom areas, like administrative boundaries or specific neighbourhoods of interest. In addition CSV files containing indicators for area summaries and the overall city are also generated, omitting geometry.  Metadata and data dictionaries are generated to accompany the data, along with reports in multiple languages.
