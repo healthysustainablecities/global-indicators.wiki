@@ -10,10 +10,10 @@ See [1. Getting Started – policy indicators](https://github.com/healthysustain
 See [2. Getting Started – software installation](https://github.com/healthysustainablecities/global-indicators/wiki/2.-Getting-Started%E2%80%90-Software-Installation) for a full Getting Started guide
 
 **Running an example analysis**     
-See (3. Running Example](https://github.com/healthysustainablecities/global-indicators/wiki/3.-Running-Example) to run an example for Las Palmas in Spain
+See [3. Running Example](https://github.com/healthysustainablecities/global-indicators/wiki/3.-Running-Example) to run an example for Las Palmas in Spain
 
 **Sensitivity analyses for boundary impact on spatial indicators**       
-See `4. Advanced Features`
+See [4. Advanced Features](https://github.com/healthysustainablecities/global-indicators/wiki/4.-Advanced-Features)
 
 **Where to get help**         
 This site includes instructions for using the GHSCI software and calculating the indicators. For further help or if you get stuck refer to [7. Frequently Asked Questions (FAQ)](https://github.com/healthysustainablecities/global-indicators/wiki/7.-Frequently-Asked-Questions-(FAQ)) and if you still have questions please contact [info@healthysustainablecities.org](mailto:info@healthysustainablecities.org)
