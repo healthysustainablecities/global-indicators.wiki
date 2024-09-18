@@ -9,6 +9,9 @@ See `1. Getting Started – policy indicators` for a full Getting Started guide
 **Getting started on the spatial indicators**       
 See `2. Getting Started – software installation` for a full Getting Started guide
 
+**Sensitivity analyses for boundary impact on spatial indicators**
+See `4. Advanced Features`
+
 **Where to get help**    
 This site includes instructions for using the GHSCI software and calculating the indicators. For further help or if you get stuck refer to `7. Frequently Asked Questions (FAQ)` and if you still have questions please contact [info@healthysustainablecities.org](mailto:info@healthysustainablecities.org)
 
