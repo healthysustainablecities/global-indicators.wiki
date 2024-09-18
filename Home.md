@@ -7,7 +7,7 @@ The [Global Healthy and Sustainable City Indicators (GHSCI) software](https://gi
 See [1. Getting Started – policy indicators](https://github.com/healthysustainablecities/global-indicators/wiki/1.-Getting-Started%E2%80%90-Policy-Indicators) for a full Getting Started guide
 
 **Getting started on the spatial indicators**            
-See `2. Getting Started – software installation` for a full Getting Started guide
+See [2. Getting Started – software installation](https://github.com/healthysustainablecities/global-indicators/wiki/2.-Getting-Started%E2%80%90-Software-Installation) for a full Getting Started guide
 
 **Running an example analysis**     
 See `3. Running Example` to run an example for Las Palmas in Spain
