@@ -9,6 +9,9 @@ See `1. Getting Started – policy indicators` for a full Getting Started guide
 **Getting started on the spatial indicators**       
 See `2. Getting Started – software installation` for a full Getting Started guide
 
+**Running an example analysis**
+See `3. Running Example` to run an example for Las Palmas in Spain
+
 **Sensitivity analyses for boundary impact on spatial indicators**
 See `4. Advanced Features`
 
