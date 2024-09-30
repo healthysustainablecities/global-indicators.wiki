@@ -4,9 +4,9 @@
 The [Global Healthy and Sustainable City Indicators (GHSCI) software](https://github.com/global-healthy-liveable-cities/global-indicators) is designed to support participation in the Global Observatory of Healthy and Sustainable Cities' [1000 Cities Challenge](https://www.healthysustainablecities.org/1000cities/). The GHSCI software is an open-source tool for measuring, monitoring and reporting on policy and spatial indicators for healthy, sustainable cities worldwide using open or custom data. In this website you will find instructions and resources to help you calculate and report indicators for healthy and sustainable cities using the GHSCI Software.
 
 **Calculating and reporting indicators for healthy and sustainable cities**   
-Getting started guides
-[Getting Started – policy indicators](https://github.com/healthysustainablecities/global-indicators/wiki/1.-Getting-Started%E2%80%90-Policy-Indicators)
-[Getting Started – software installation](https://github.com/healthysustainablecities/global-indicators/wiki/2.-Getting-Started%E2%80%90-Software-Installation)
+Getting started guides      
+[Getting Started – policy indicators](https://github.com/healthysustainablecities/global-indicators/wiki/1.-Getting-Started%E2%80%90-Policy-Indicators)           
+[Getting Started – software installation](https://github.com/healthysustainablecities/global-indicators/wiki/3.-Running-Example)
 
 **Where to get help**         
 This site includes instructions for using the GHSCI software and calculating the indicators. Please visit our frequently asked questions (FAQ) page for common issues with software installation, 
