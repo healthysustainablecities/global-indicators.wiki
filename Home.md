@@ -83,9 +83,9 @@ The software is designed to be used by local experts as part of multi-disciplina
 
 **Additional Resources**      
 Additional resources can be found on the GOHSC website [“Resources” tab](https://www.healthysustainablecities.org/resources)
-Additional resources can be found on the GOHSC website [“Resources” tab](https://www.healthysustainablecities.org/resources) 
-•	Review the [webinars](https://www.healthysustainablecities.org/resources#webinars)
-•	Review the [training videos](https://www.healthysustainablecities.org/resources#training-videos)
-•	Review our[ publications](https://www.healthysustainablecities.org/publications) 
-•	Installation and usage of the software are detailed on our software website at https://healthysustainablecities.github.io/software/
+Additional resources can be found on the GOHSC website [“Resources” tab](https://www.healthysustainablecities.org/resources)     
+•	Review the [webinars](https://www.healthysustainablecities.org/resources#webinars)        
+•	Review the [training videos](https://www.healthysustainablecities.org/resources#training-videos)       
+•	Review our[ publications](https://www.healthysustainablecities.org/publications)      
+•	Installation and usage of the software are detailed on our software website at https://healthysustainablecities.github.io/software/     
 
