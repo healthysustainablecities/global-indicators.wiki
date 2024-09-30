@@ -42,8 +42,6 @@ The default core set of **spatial urban indicators** calculated includes:
 - A score for access to a range of daily living amenities
 - A walkability index
 
-The tool can also be used to summarise and visualise policy indicators data collected using the [1000 Cities challenge policy checklist tool](https://github.com/healthysustainablecities/global-indicators/raw/refs/heads/main/process/data/policy_review/gohsc-policy-indicator-checklist.xlsx).
-
 **Calculate Policy Indicator**    
 The policy indicators for the 1000 Cities Challenge assess the presence and quality of a wide range of urban and transport policies that contribute to creating healthy and sustainable urban environments. 
 The policy indicators include:        
