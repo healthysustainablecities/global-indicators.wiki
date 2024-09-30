@@ -82,8 +82,8 @@ Generated outputs include:
 The software is designed to be used by local experts as part of multi-disciplinary teams participating in the [1000 Cities Challenge](https://www.healthysustainablecities.org/1000cities); but anyone (e.g. students, enthusiasts) can use the open-source software.
 
 **Additional Resources**      
-Additional resources can be found on the GOHSC website [“Resources” tab](https://www.healthysustainablecities.org/resources)
-Additional resources can be found on the GOHSC website [“Resources” tab](https://www.healthysustainablecities.org/resources)     
+Additional resources can be found on the GOHSC website [“Resources” tab](https://www.healthysustainablecities.org/resources)       
+   
 •	Review the [webinars](https://www.healthysustainablecities.org/resources#webinars)        
 •	Review the [training videos](https://www.healthysustainablecities.org/resources#training-videos)       
 •	Review our[ publications](https://www.healthysustainablecities.org/publications)      
