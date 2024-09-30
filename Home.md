@@ -61,9 +61,6 @@ The policy indicators include:
 - Distribution of employment    
 - Distance to public transport    
 
-
-
-
 **Generate Resources**     
 The resulting city-specific resources can be used to provide evidence to support policymakers and planners to strengthen urban policy, target interventions within cities, compare performance across cities, and when measured across time can be used to monitor progress towards achieving urban design goals for reducing inequities. Moreover, they provide a rich source of data for those advocating for disadvantaged and vulnerable community populations.
 
@@ -81,7 +78,8 @@ Generated outputs include:
 
 The software is designed to be used by local experts as part of multi-disciplinary teams participating in the [1000 Cities Challenge](https://www.healthysustainablecities.org/1000cities); but anyone (e.g. students, enthusiasts) can use the open-source software.
 
-**Additional Resources**      
+**Additional Resources**    
+  
 Additional resources can be found on the GOHSC website [“Resources” tab](https://www.healthysustainablecities.org/resources)       
    
 •	Review the [webinars](https://www.healthysustainablecities.org/resources#webinars)        
