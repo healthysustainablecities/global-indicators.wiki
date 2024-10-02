@@ -18,8 +18,6 @@ The [Global Healthy and Sustainable City Indicators (GHSCI, or global-indicators
 Review the following video to learn more about the software:
 [![image](https://github.com/user-attachments/assets/c7d4c49b-f9a0-4d0d-be30-90bce44266f9)](https://www.youtube.com/watch?v=Hy0x_wEU0BY)
 
-[![image](https://github.com/user-attachments/assets/7a1149ec-cd40-480c-8f03-fee40db40397)](https://www.youtube.com/watch?v=RcDBi6Fb_RU "Global Healthy and Sustainable City Indicators open source software")
-
 ![image](https://github.com/global-healthy-liveable-cities/global-indicators/assets/12984626/6f7d9c8a-47b2-496f-983b-820f5e86d0b5)
 
 *Figure 1. The GHSCI tool can be used to create and report on policy and spatial indicators for cities around the world from your web browser, or optionally as code, a Jupyter notebook, or from the command line*
