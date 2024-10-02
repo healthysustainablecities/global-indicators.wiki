@@ -76,7 +76,7 @@ The software is designed to be used by local experts as part of multi-disciplina
 
 **Additional Resources**    
   
-Additional resources can be found on the GOHSC website [“Resources”](https://www.healthysustainablecities.org/resources)tab       
+Additional resources can be found on the GOHSC website [“Resources”](https://www.healthysustainablecities.org/resources) tab       
    
 •	Review the [webinars](https://www.healthysustainablecities.org/resources#webinars)        
 •	Review the [training videos](https://www.healthysustainablecities.org/resources#training-videos)       
