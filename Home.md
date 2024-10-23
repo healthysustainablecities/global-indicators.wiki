@@ -5,8 +5,8 @@ The [Global Healthy and Sustainable City Indicators (GHSCI) software](https://gi
 
 **Calculating and reporting indicators for healthy and sustainable cities**   
 Getting started guides      
-[Getting Started – policy indicators](https://github.com/healthysustainablecities/global-indicators/wiki/1.-Policy-Indicators)           
-[Getting Started – spatial indicators and reporting software](https://github.com/healthysustainablecities/global-indicators/wiki/2.-Spatial-indicators-and-reporting-software)
+[Policy indicators](https://github.com/healthysustainablecities/global-indicators/wiki/1.-Policy-Indicators)           
+[Spatial indicators and reporting software](https://github.com/healthysustainablecities/global-indicators/wiki/2.-Spatial-indicators-and-reporting-software)
 
 **Where to get help**         
 This site includes instructions for using the GHSCI software and calculating the indicators. Please visit our frequently asked questions (FAQ) page for common issues with software installation, 
