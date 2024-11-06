@@ -11,7 +11,7 @@ Getting started guides
 **Where to get help**         
 This site includes instructions for using the GHSCI software to calculate and report on policy and spatial indicators for your city or region of interest. 
 
-If you get stuck, please visit our frequently asked questions (FAQ) page where we list solutions to challenges other users may have faced when  conducting policy or spatial analyses, as well as installing and using the analysis and reporting software.
+If you get stuck, please visit our [frequently asked questions (FAQ)](https://github.com/healthysustainablecities/global-indicators/wiki/9.-Frequently-Asked-Questions-(FAQ)) page where we list solutions to challenges other users may have faced when  conducting policy or spatial analyses, as well as installing and using the analysis and reporting software.
 
 For further help, please contact [info@healthysustainablecities.org](mailto:info@healthysustainablecities.org).
 
