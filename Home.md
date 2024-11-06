@@ -9,8 +9,11 @@ Getting started guides
 [Spatial indicators and reporting software](https://github.com/healthysustainablecities/global-indicators/wiki/2.-Spatial-indicators-and-reporting-software)
 
 **Where to get help**         
-This site includes instructions for using the GHSCI software and calculating the indicators. Please visit our frequently asked questions (FAQ) page for common issues with software installation, 
-For further help or if you get stuck, please contact [info@healthysustainablecities.org](mailto:info@healthysustainablecities.org)
+This site includes instructions for using the GHSCI software to calculate and report on policy and spatial indicators for your city or region of interest. 
+
+If you get stuck, please visit our frequently asked questions (FAQ) page where we list solutions to challenges other users may have faced when  conducting policy or spatial analyses, as well as installing and using the analysis and reporting software.
+
+For further help, please contact [info@healthysustainablecities.org](mailto:info@healthysustainablecities.org).
 
 ## Overview
 The [Global Healthy and Sustainable City Indicators (GHSCI, or global-indicators) software](https://github.com/healthysustainablecities/global-indicators) can be run as code or as an app in your web browser and can be configured to support comparisons within- and between-cities and across time, benchmarking, analysis and monitoring of local policies, tracking progress, and informing interventions towards achieving healthy, equitable and sustainable cities (Figure 1). It also supports generating resources including maps, figures and reports in multiple languages, so these can be made accessible for use by local communities and stakeholders as a source of evidence to advocate for change.  
