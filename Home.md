@@ -84,5 +84,5 @@ Additional resources can be found on the GOHSC website [“Resources”](https:/
 •	Review the [webinars](https://www.healthysustainablecities.org/resources#webinars)        
 •	Review the [training videos](https://www.healthysustainablecities.org/resources#training-videos)       
 •	Review our[ publications](https://www.healthysustainablecities.org/publications)      
-•	Installation and usage of the software are detailed on our software website at https://healthysustainablecities.github.io/software/     
+•	Follow our [instructions](https://github.com/healthysustainablecities/global-indicators/wiki/2.-Spatial-indicators-and-reporting-software) to install and use the Global Healthy and Sustainable City Indicators software for analysis and reporting
 
