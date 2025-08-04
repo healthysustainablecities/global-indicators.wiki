@@ -77,7 +77,7 @@ Land use and transport policies play a key role in limiting air pollution, with 
 
 ### Land use policies to reduce air pollution exposure
 
-CLIMATE DISASTER RISK REDUCTION POLICIES
+## CLIMATE DISASTER RISK REDUCTION POLICIES
 In the face of climate change, built environments need to be designed to reduce the health impacts of increasingly frequent and severe extreme weather events, such as heat waves, flooding, bushfires/wildfires and extreme storms.	
 
 ### Adaptation and disaster risk reduction strategies
