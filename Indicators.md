@@ -2,13 +2,13 @@
 
 Public policies are essential for supporting the design and creation of healthy and sustainable cities and neighbourhoods. The Global Observatory of Healthy and Sustainable Cities 1000 Cities Challenge Urban Policy Checklist assesses the presence and quality of recommended policies for your city. The checklist can then be used to generate a city scorecard and report, which summarise policy indicators for your city, and are designed to be tools to assist in advocating for change.
 
-The 1000 Cities Challenge policy indicators are used to evaluate whether policies are 
+The 1000 Cities Challenge policy indicators are used to evaluate whether policies are: 
 - **aligned** with the principles of healthy and sustainable cities, 
 - **mandatory**/legally required to be adhered 
-- accompanied by a **measurable** target, standard or threshold and/or delivery timeframe
-  - and if so, is this informed by established standards and research evidence
+- accompanied by a **measurable** target, standard or threshold
+  - and if so, whether this is informed by established standards and research evidence
 
-The policy checklist was developed through a study of 25 diverse cities published in The Lancet Global Health Series on Urban Design, Transport and Planning:
+The policy checklist was adapted from a study of 25 diverse cities published in The Lancet Global Health Series on Urban Design, Transport and Planning:
 
 > Lowe M, Adlakha D, Sallis JF, et al. City planning policies to support health and sustainability: an international comparison of policy indicators for 25 cities. The Lancet Global Health 2022; 10(6): e882 - e94. https://doi.org/10.1016/S2214-109X(22)00069-9
 
