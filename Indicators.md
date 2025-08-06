@@ -78,16 +78,19 @@ Local access to high-quality public open space promotes recreational physical ac
 
 ### Minimum requirements for public open space access
 
-## URBAN AIR QUALITY AND NATURE-BASED SOLUTIONS POLICIES	
-Land use and transport policies play a key role in limiting air pollution, with multiple benefits for health and sustainability. Nature-based solutions, including urban greening and urban biodiversity protection, have mental health benefits by increasing contact with nature. Green spaces and vegetation cover can cool cities and help build resilience to extreme heat.
+## URBAN AIR QUALITY
+Land use and transport policies play a key role in limiting air pollution, with multiple benefits for health and sustainability.
+
+### Transport policies to limit air pollution
+
+### Land use policies to reduce air pollution exposure 
+
+## NATURE-BASED SOLUTIONS
+Nature-based solutions, including urban greening and urban biodiversity protection, have mental health benefits by increasing contact with nature. Green spaces and vegetation cover can cool cities and help build resilience to extreme heat.
 
 ### Tree canopy and urban greening requirements
 
 ### Urban biodiversity protection & promotion
-
-### Transport policies to limit air pollution
-
-### Land use policies to reduce air pollution exposure
 
 ## CLIMATE DISASTER RISK REDUCTION POLICIES
 In the face of climate change, built environments need to be designed to reduce the health impacts of increasingly frequent and severe extreme weather events, such as heat waves, flooding, bushfires/wildfires and extreme storms.	
