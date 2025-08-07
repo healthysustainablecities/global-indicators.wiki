@@ -78,14 +78,14 @@ Local access to high-quality public open space promotes recreational physical ac
 
 ### Minimum requirements for public open space access
 
-## URBAN AIR QUALITY
+## URBAN AIR QUALITY POLICIES
 Land use and transport policies play a key role in limiting air pollution, with multiple benefits for health and sustainability.
 
 ### Transport policies to limit air pollution
 
 ### Land use policies to reduce air pollution exposure 
 
-## NATURE-BASED SOLUTIONS
+## NATURE-BASED SOLUTIONS POLICIES
 Nature-based solutions, including urban greening and urban biodiversity protection, have mental health benefits by increasing contact with nature. Green spaces and vegetation cover can cool cities and help build resilience to extreme heat.
 
 ### Tree canopy and urban greening requirements
@@ -110,7 +110,7 @@ They are based on a series of indicators calculated for 25 diverse cities in The
 
 ### Street intersection density per km² 
 
-### Neighbourhood poulation density
+### Neighbourhood population density
 Population density within a 1km walkable neighbourhood
 
 ### Neighbourhood intersection density
