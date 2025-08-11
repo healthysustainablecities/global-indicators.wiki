@@ -17,12 +17,13 @@ For further help, you can request support online [here](https://github.com/healt
 
 ## Overview
 The [Global Healthy and Sustainable City Indicators (GHSCI, or global-indicators) software](https://github.com/healthysustainablecities/global-indicators) can be run as code or as an app in your web browser and can be configured to support comparisons within- and between-cities and across time, benchmarking, analysis and monitoring of local policies, tracking progress, and informing interventions towards achieving healthy, equitable and sustainable cities (Figure 1). It also supports generating resources including maps, figures and reports in multiple languages, so these can be made accessible for use by local communities and stakeholders as a source of evidence to advocate for change.  
-   
-[![image](https://github.com/user-attachments/assets/7a1149ec-cd40-480c-8f03-fee40db40397)](https://www.youtube.com/watch?v=Hy0x_wEU0BY)
 
 ![image](https://github.com/healthysustainablecities/global-indicators/assets/12984626/6f7d9c8a-47b2-496f-983b-820f5e86d0b5)
 
 *Figure 1. The GHSCI tool can be used to create and report on policy and spatial indicators for cities around the world from your web browser, or optionally as code, a Jupyter notebook, or from the command line*
+
+   
+[![image](https://github.com/user-attachments/assets/7a1149ec-cd40-480c-8f03-fee40db40397)](https://www.youtube.com/watch?v=Hy0x_wEU0BY)
 
 
 ## What does this do?
