@@ -20,7 +20,7 @@ The [Global Healthy and Sustainable City Indicators (GHSCI, or global-indicators
    
 [![image](https://github.com/user-attachments/assets/7a1149ec-cd40-480c-8f03-fee40db40397)](https://www.youtube.com/watch?v=Hy0x_wEU0BY)
 
-![image](https://private-user-images.githubusercontent.com/12984626/249986073-6f7d9c8a-47b2-496f-983b-820f5e86d0b5.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NTI3MjU0MDQsIm5iZiI6MTc1MjcyNTEwNCwicGF0aCI6Ii8xMjk4NDYyNi8yNDk5ODYwNzMtNmY3ZDljOGEtNDdiMi00OTZmLTk4M2ItODIwZjVlODZkMGI1LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTA3MTclMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUwNzE3VDA0MDUwNFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTQxYjRmMDExODhhYmFiOTM2ZmUxZDM3ZmI0YTdjMjE0MzY2ZWFkMzQ3Nzc5MzZkMWMyOTZjNWZiYmE0NGYwOTQmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.z6UVZnz0EMjCpZFg9jVWtHrSpKgvVwi94xXYGmk327k)
+![image](https://github.com/healthysustainablecities/global-indicators/assets/12984626/6f7d9c8a-47b2-496f-983b-820f5e86d0b5)
 
 *Figure 1. The GHSCI tool can be used to create and report on policy and spatial indicators for cities around the world from your web browser, or optionally as code, a Jupyter notebook, or from the command line*
 
