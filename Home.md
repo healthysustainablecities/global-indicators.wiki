@@ -28,7 +28,7 @@ The [Global Healthy and Sustainable City Indicators (GHSCI, or global-indicators
 
 ## What does this do?
 
-**Calculate Spatial Indicators**    
+**Evaluate Spatial Indicators**    
 The core set of spatial indicators is calculated for point locations, a small area grid (e.g. 100m), and overall city estimates. Optionally, indicators can also be calculated for custom areas, like administrative boundaries or specific neighbourhoods of interest.
 
 The default core set of **spatial urban indicators** calculated includes:
@@ -43,7 +43,7 @@ The default core set of **spatial urban indicators** calculated includes:
 - A score for access to a range of daily living amenities
 - A walkability index
 
-**Calculate Policy Indicator**    
+**Evaluate Policy Indicators**    
 The policy indicators for the 1000 Cities Challenge assess the presence and quality of a wide range of urban and transport policies that contribute to creating healthy and sustainable urban environments. 
 The policy indicators include:        
 - Integrated transport and urban planning     
