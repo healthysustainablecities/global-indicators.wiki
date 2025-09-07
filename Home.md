@@ -28,22 +28,7 @@ The [Global Healthy and Sustainable City Indicators (GHSCI, or global-indicators
 
 ## What does this do?
 
-**Evaluate Spatial Indicators**    
-The core set of spatial indicators is calculated for point locations, a small area grid (e.g. 100m), and overall city estimates. Optionally, indicators can also be calculated for custom areas, like administrative boundaries or specific neighbourhoods of interest.
-
-The default core set of **spatial urban indicators** calculated includes:
-- Urban area in square kilometres
-- Population density (persons per square kilometre)
-- Street connectivity (intersections per square kilometre)
-- Access to destinations within 500 meters:
-    - a supermarket
-    - a convenience store
-    - a public transport stop (any; or optionally, regularly serviced)
-    - a public open space (e.g. park or square; any, or larger than 1.5 hectares)
-- A score for access to a range of daily living amenities
-- A walkability index
-
-**Evaluate Policy Indicators**    
+**Policy Indicators**    
 The policy indicators for the 1000 Cities Challenge assess the presence and quality of a wide range of urban and transport policies that contribute to creating healthy and sustainable urban environments. 
 The policy indicators include:        
 - Integrated transport and urban planning     
@@ -59,6 +44,21 @@ The policy indicators include:
 - Destination accessibility   
 - Distribution of employment    
 - Distance to public transport    
+
+**Spatial Indicators**    
+The core set of spatial indicators is calculated for point locations, a small area grid (e.g. 100m), and overall city estimates. Optionally, indicators can also be calculated for custom areas, like administrative boundaries or specific neighbourhoods of interest.
+
+The default core set of **spatial urban indicators** calculated includes:
+- Urban area in square kilometres
+- Population density (persons per square kilometre)
+- Street connectivity (intersections per square kilometre)
+- Access to destinations within 500 meters:
+    - a supermarket
+    - a convenience store
+    - a public transport stop (any; or optionally, regularly serviced)
+    - a public open space (e.g. park or square; any, or larger than 1.5 hectares)
+- A score for access to a range of daily living amenities
+- A walkability index
 
 **Generate Resources**     
 The resulting city-specific resources can be used to provide evidence to support policymakers and planners to strengthen urban policy, target interventions within cities, compare performance across cities, and when measured across time can be used to monitor progress towards achieving urban design goals for reducing inequities. Moreover, they provide a rich source of data for those advocating for disadvantaged and vulnerable community populations.
