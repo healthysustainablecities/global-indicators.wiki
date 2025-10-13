@@ -30,23 +30,23 @@ Many sectors are involved in creating healthy and sustainable cities, including 
 ## WALKABILITY AND DESTINATION ACCESS POLICIES
 Walkable neighbourhoods provide opportunities for active, healthy, and sustainable lifestyles through having sufficient but not excessive population density to support adequate provision of local amenities, including public transport services. They also have mixed land uses and well-connected streets, to ensure proximate and convenient access to destinations. High-quality pedestrian and cycling infrastructure and reducing traffic through managing demand for car use can also encourage active transport.
 
-### Street connectivity requirements
+### Walking participation
+
+### Cycling participation
+
+### Pedestrian infrastructure
+
+### Cycling infrastructure 
+
+### Traffic safety
 
 ### Parking restrictions to discourage car use
 
-### Traffic safety requirements
+### Street connectivity
 
-### Pedestrian infrastructure provision
+### Housing or population density
 
-### Cycling infrastructure provision
-
-### Walking participation targets
-
-### Cycling participation targets
-
-### Housing density requirements
-
-### Residential building height restrictions
+### Residential building heights
 
 ### Limits on greenfield housing development
 
@@ -56,27 +56,34 @@ Walkable neighbourhoods provide opportunities for active, healthy, and sustainab
 
 ### Close distance to daily living destinations
 
-### Employment distribution requirements
-
-### Ratio of jobs to housing
-
 ### Healthy food environments
 
 ### Crime prevention through environmental design
 
+### Employment distribution requirements
+
+### Ratio of jobs to housing
+
 ## PUBLIC TRANSPORT POLICIES
 Easy access to frequent public transport is a key determinant of healthy and sustainable transport systems. Public transport near housing and employment increases the mode share of public transport trips, thus encouraging transport-related walking; offering access to regional jobs and services; improving health, economic development, and social inclusiveness; and reducing pollution and carbon emissions. The frequency of services also encourages public transport use, in addition to the proximity of stations or stops.
 
-### Requirements for public transport access to employment and services
+### Access to employment and services via public transport
 
-### Minimum requirements for public transport access
+### Public transport access
 
-### Targets for public transport use
+### Public transport use
 
 ## PUBLIC OPEN SPACE POLICIES
 Local access to high-quality public open space promotes recreational physical activity and mental health. Nearby public open space creates convivial, attractive environments, helps cool the city and protects biodiversity. As cities densify and private open space declines, providing more public open space is critical for population health. Having public open space within 400-800 m of homes can encourage walking. Access to larger parks may also be important.
 
-### Minimum requirements for public open space access
+### Public open space access
+
+## NATURE-BASED SOLUTIONS POLICIES
+Nature-based solutions, including urban greening and urban biodiversity protection, have mental health benefits by increasing contact with nature. Green spaces and vegetation cover can cool cities and help build resilience to extreme heat.
+
+### Tree canopy and urban greening
+
+### Urban biodiversity protection & promotion
 
 ## URBAN AIR QUALITY POLICIES
 Land use and transport policies play a key role in limiting air pollution, with multiple benefits for health and sustainability.
@@ -84,13 +91,6 @@ Land use and transport policies play a key role in limiting air pollution, with 
 ### Transport policies to limit air pollution
 
 ### Land use policies to reduce air pollution exposure 
-
-## NATURE-BASED SOLUTIONS POLICIES
-Nature-based solutions, including urban greening and urban biodiversity protection, have mental health benefits by increasing contact with nature. Green spaces and vegetation cover can cool cities and help build resilience to extreme heat.
-
-### Tree canopy and urban greening requirements
-
-### Urban biodiversity protection & promotion
 
 ## CLIMATE DISASTER RISK REDUCTION POLICIES
 In the face of climate change, built environments need to be designed to reduce the health impacts of increasingly frequent and severe extreme weather events, such as heat waves, flooding, bushfires/wildfires and extreme storms.	
