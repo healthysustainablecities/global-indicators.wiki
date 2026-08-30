@@ -83,7 +83,7 @@ data: "other_custom_data/my_retail.shp -where \"CATEGORY='supermarket'\""
 
 `configuration/osm_destination_definitions.csv` defines further categories that are imported and mapped but not analysed by default, including `restaurant`, `cafe`, `food_court`, `fast_food`, `pub` and `bar`.  Data may be supplied for these in the same way.
 
-You may also define a category of your own.  Because it cannot be looked up, give it a plain language name and a domain:
+You may also define a category of your own, along with a plain language name and domain:
 
 ```yaml
 points_of_interest:
@@ -93,13 +93,15 @@ points_of_interest:
     domain: Community facilities
 ```
 
-**A new category will not produce an access indicator on its own.**  It will be imported, counted and included in the study region geopackage, but an indicator is only calculated for categories listed under `Destinations` in `configuration/indicators.yml`.  To have one calculated, that file must also be extended to include the new category and its output name.  This is the most common surprise when supplying custom destinations, so it is worth checking your indicator output before running a full analysis.
+**A new category will not currently produce an access indicator on its own.**  It will be imported, counted and included in the study region geopackage, but an indicator is only calculated for categories listed under `Destinations` in `configuration/indicators.yml`.  To have one calculated, that file must also be extended to include the new category and its output name.  
 
-### A note on naming
+An update has been planned that allows for configuring new indicators directly in configuration files.
+
+#### Note
 
 The project level configuration file, `configuration/config.yml`, also has a `points_of_interest` setting.  That one records the OpenStreetMap destination definitions used across all study regions, and is unrelated to the region level setting described here.
 
-### Deprecated: `custom_destinations`
+#### Deprecated: `custom_destinations`
 
 Older configurations may use a `custom_destinations` section, describing a single file of points with `name_field`, `description_field`, `lat`, `lon` and `epsg` parameters.  This is retained so that existing configurations continue to work, but it is not recommended for new ones: use `points_of_interest` instead, which handles any spatial format and coordinate reference system, supports layer selection and filtering, and can replace as well as supplement OpenStreetMap.
 
